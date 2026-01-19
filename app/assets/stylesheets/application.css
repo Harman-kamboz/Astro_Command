@@ -1,0 +1,47 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.zodiac-grid,
+.prediction-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.zodiac-card,
+.prediction-card,
+.extra-card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+  margin-top: 8px;
+}
+
+.zodiac-card:hover,
+.prediction-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

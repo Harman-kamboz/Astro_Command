@@ -1,0 +1,36 @@
+<div class="container">
+  <h1><%= @symbol %> <%= @sign_name %> Horoscope</h1>
+
+  <div class="prediction-grid">
+    <div class="prediction-card">
+      <h3>🌟 General</h3>
+      <p><%= @general %></p>
+    </div>
+
+    <div class="prediction-card">
+      <h3>❤️ Love</h3>
+      <p><%= @love %></p>
+    </div>
+
+    <div class="prediction-card">
+      <h3>💼 Career</h3>
+      <p><%= @career %></p>
+    </div>
+
+    <div class="prediction-card">
+      <h3>🌿 Health</h3>
+      <p><%= @health %></p>
+    </div>
+  </div>
+
+  <% if @aspect %>
+    <div class="extra-card">
+      <h3>🪐 Planetary Influence</h3>
+      <p>
+        <%= @aspect["planet_one"]["name"] %>
+        <%= @aspect["aspect"]["name"] %>
+        <%= @aspect["planet_two"]["name"] %>
+      </p>
+    </div>
+  <% end %>
+</div>

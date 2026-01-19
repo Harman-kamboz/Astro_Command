@@ -1,0 +1,14 @@
+<div class="container">
+  <h1>🔮 Daily Horoscope</h1>
+
+  <div class="zodiac-grid">
+    <% @signs.each do |sign| %>
+      <%= link_to horoscope_path(sign),
+                  class: "zodiac-card",
+                  data: { turbo: false } do %>
+        <h3><%= sign.capitalize %></h3>
+        <p>View Today’s Prediction</p>
+      <% end %>
+    <% end %>
+  </div>
+</div>
