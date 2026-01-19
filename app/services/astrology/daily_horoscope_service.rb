@@ -4,7 +4,6 @@ module Astrology
 
     def self.daily_horoscope(sign)
       response = Astrology::ApiClient.new.daily_horoscope(sign, Time.zone.now.in_time_zone("Asia/Kolkata").iso8601)
-      debugger
       daily = response.parsed_response.dig("data", "daily_predictions", 0)
       predictions = map_predictions(daily["predictions"])
       ai_response = Astrology::Ai::GroqClient.chat(predictions)
